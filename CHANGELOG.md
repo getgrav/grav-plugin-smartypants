@@ -1,5 +1,5 @@
 # v2.6.2
-## 12/12/2026
+## 12/17/2026
 
 1. [](#bugfix)
     * Fixed YAML that Grav 2.2.43 and later reject with its strict parser, which kept the plugin out of Admin2
